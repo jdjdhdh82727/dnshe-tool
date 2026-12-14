@@ -1,0 +1,19 @@
+[package]
+name = "dnshe-tool"
+version = "1.0.0"
+edition = "2024"
+
+[[bin]]
+name = "dnshe-tool"
+path = "src/main.rs"
+
+[dependencies]
+futures-util = "0.3"
+cli-engine = "0.10.7"
+clap = "4.5"
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", features = ["json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+dirs = "6"

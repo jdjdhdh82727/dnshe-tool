@@ -1,0 +1,1 @@
+{"rustc":3976008352820421664,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[10906402600214287920,"build_script_build",false,7307985885524616889]],"local":[{"RerunIfChanged":{"output":"release/build/serde-eb20bd000a72ca16/output","paths":["build.rs"]}}],"rustflags":[],"config":0,"compile_kind":0}
